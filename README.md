@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Attio is a modern, flexible, and data-driven customer relationship management (CRM) platform that lets revenue teams build a CRM around their unique data model with customizable objects, attributes, lists, and workflows. Attio syncs contacts and companies from email and calendar, enriches them with data, and powers reporting, sequences, and automations. The Attio REST API exposes full CRUD access to records, lists, objects, attributes, tasks, notes, threads, comments, and webhooks using Bearer token authentication and a public OpenAPI specification.
+Attio is a modern, flexible, and data‑driven customer relationship management (CRM) platform that enables revenue teams to build a customized CRM around their unique data model. It offers customizable objects, attributes, lists, and workflows, and syncs contacts and companies from email and calendar. Attio enriches data, powers reporting, sequences, and automations, and provides a REST API with full CRUD access to records, lists, objects, attributes, tasks, notes, threads, comments, and webhooks, secured by Bearer token authentication. The platform supports agentic revenue, AI‑driven insights, and integrates with popular tools such as Gmail, Outlook, Slack, and Zapier.nd a public OpenAPI specification.
 
 **Areas:** CRM · Sales · Contacts · Companies · Pipelines · Workflows · A2A
 
@@ -72,7 +72,7 @@ Attio is a modern, flexible, and data-driven customer relationship management (C
 
 Everything profiled for Attio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/attio/](https://apis.io/providers/attio/)** — or go straight to one of the APIs or properties below.
 
-### APIs (17)
+### APIs (25)
 
 - [Attio Attributes API](https://apis.io/apis/attio/attio-attributes-api/) — The Attributes API from Attio — 2 operation(s) for attributes.
 - [Attio Call Recordings API](https://apis.io/apis/attio/attio-call-recordings-api/) — The Call Recordings API from Attio — 1 operation(s) for call recordings.
@@ -91,6 +91,14 @@ Everything profiled for Attio is published on APIs.io rather than in this reposi
 - [Attio Workspace Members API](https://apis.io/apis/attio/attio-workspace-members-api/) — The Workspace Members API from Attio — 2 operation(s) for workspace members.
 - [Attio List Entries API](https://apis.io/apis/attio/attio-list-entries-api/) — Entries within a list, referencing a parent record.
 - [Attio O Auth API](https://apis.io/apis/attio/attio-oauth-api/) — The OAuth API from Attio — 2 operation(s) for oauth.
+- [Attio Activities API](https://apis.io/apis/attio/attio-activities-api/) — Activities model event-based data that can be logged against a record, for example a phone call. Each activity extends a schema, which supplies the…
+- [Attio Activity records API](https://apis.io/apis/attio/attio-activity-records-api/) — Activity records are individual instances of activities, for example one specific phone call.
+- [Attio Emails API](https://apis.io/apis/attio/attio-emails-api/) — Emails are messages synced from connected mailboxes.
+- [Attio Sequences API](https://apis.io/apis/attio/attio-sequences-api/) — Sequences are automated email campaigns sent from Attio.
+- [Attio SQL API](https://apis.io/apis/attio/attio-sql-api/) — Query records and list entries across your workspace using SQL. A single query can reference any object or list in the workspace.
+- [Attio Transcripts API](https://apis.io/apis/attio/attio-transcripts-api/) — Transcripts contain the speech segments and speaker information for a call recording. They are linked to call recordings.
+- [Attio Views API](https://apis.io/apis/attio/attio-views-api/) — Views are saved table or board layouts for an object or a list.
+- [Attio Workspace blocklist API](https://apis.io/apis/attio/attio-workspace-blocklist-api/) — An address is an email address (jane@acme.com) or a domain (acme.com). The workspace blocklist is the workspace-wide list of addresses whose emails and…
 
 ### Published properties
 
@@ -107,6 +115,12 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Attio Agentic Access](https://apis.io/agentic-access/attio/attio-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Attio Context](https://apis.io/jsonld/attio/attio-context/)
 
 #### Collections (19)
 
@@ -131,6 +145,34 @@ Postman and Open Collection request collections.
 - [Attio REST Attributes Threads API](https://apis.io/collections/attio/open-attio-threads-api/)
 - [Attio REST Attributes Webhooks API](https://apis.io/collections/attio/open-attio-webhooks-api/)
 - [Attio REST Attributes Workspace Members API](https://apis.io/collections/attio/open-attio-workspace-members-api/)
+
+#### Overlays (17)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Attio Attributes Api Phrasing Overlay](https://apis.io/overlays/attio/attio-attributes-api-phrasing-overlay/)
+- [Attio Call Recordings Api Phrasing Overlay](https://apis.io/overlays/attio/attio-call-recordings-api-phrasing-overlay/)
+- [Attio Comments Api Phrasing Overlay](https://apis.io/overlays/attio/attio-comments-api-phrasing-overlay/)
+- [Attio Entries Api Phrasing Overlay](https://apis.io/overlays/attio/attio-entries-api-phrasing-overlay/)
+- [Attio Files Api Phrasing Overlay](https://apis.io/overlays/attio/attio-files-api-phrasing-overlay/)
+- [Attio List Entries Api Phrasing Overlay](https://apis.io/overlays/attio/attio-list-entries-api-phrasing-overlay/)
+- [Attio Lists Api Phrasing Overlay](https://apis.io/overlays/attio/attio-lists-api-phrasing-overlay/)
+- [Attio Meetings Api Phrasing Overlay](https://apis.io/overlays/attio/attio-meetings-api-phrasing-overlay/)
+- [Attio Meta Api Phrasing Overlay](https://apis.io/overlays/attio/attio-meta-api-phrasing-overlay/)
+- [Attio Notes Api Phrasing Overlay](https://apis.io/overlays/attio/attio-notes-api-phrasing-overlay/)
+- [Attio Oauth Api Phrasing Overlay](https://apis.io/overlays/attio/attio-oauth-api-phrasing-overlay/)
+- [Attio Objects Api Phrasing Overlay](https://apis.io/overlays/attio/attio-objects-api-phrasing-overlay/)
+- [Attio Records Api Phrasing Overlay](https://apis.io/overlays/attio/attio-records-api-phrasing-overlay/)
+- [Attio Tasks Api Phrasing Overlay](https://apis.io/overlays/attio/attio-tasks-api-phrasing-overlay/)
+- [Attio Threads Api Phrasing Overlay](https://apis.io/overlays/attio/attio-threads-api-phrasing-overlay/)
+- [Attio Webhooks Api Phrasing Overlay](https://apis.io/overlays/attio/attio-webhooks-api-phrasing-overlay/)
+- [Attio Workspace Members Api Phrasing Overlay](https://apis.io/overlays/attio/attio-workspace-members-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Attio API Rules](https://apis.io/rules/attio/attio-rules/)
 
 #### Security (2)
 
@@ -169,9 +211,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://attio.com)
 - [Documentation](https://docs.attio.com)
+- [Getting started](https://attio.com/help/academy/attio-for-product-led-growth/onboarding-your-team)
+- [API reference](https://docs.attio.com/rest-api/overview)
 - [Pricing](https://attio.com/pricing)
+- [Support](https://attio.com/help)
+- [Changelog](https://attio.com/changelog)
 - [Blog](https://attio.com/blog)
+- [Trust centre](https://trust.attio.com/)
+- [Terms of service](https://attio.com/legal/terms-and-conditions)
+- [Privacy policy](https://attio.com/legal/privacy)
 - [GitHub](https://github.com/attio)
+- [Status](https://status.attio.com/)
 
 ## API Evangelist rating
 
