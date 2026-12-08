@@ -116,6 +116,34 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Attio Agentic Access](https://apis.io/agentic-access/attio/attio-agentic-access/)
 
+#### JSON Schema (23)
+
+The data models the API reads and writes.
+
+- [activity](https://apis.io/schemas/attio/attio-activity/)
+- [attribute](https://apis.io/schemas/attio/attio-attribute/)
+- [Connected File](https://apis.io/schemas/attio/attio-connected-file/)
+- [Connected Folder](https://apis.io/schemas/attio/attio-connected-folder/)
+- [email](https://apis.io/schemas/attio/attio-email/)
+- [File](https://apis.io/schemas/attio/attio-file/)
+- [Folder](https://apis.io/schemas/attio/attio-folder/)
+- [input-value](https://apis.io/schemas/attio/attio-input-value/)
+- [list](https://apis.io/schemas/attio/attio-list/)
+- [list-view-with-definition](https://apis.io/schemas/attio/attio-list-view-with-definition/)
+- [meeting](https://apis.io/schemas/attio/attio-meeting/)
+- [note](https://apis.io/schemas/attio/attio-note/)
+- [object](https://apis.io/schemas/attio/attio-object/)
+- [object-view](https://apis.io/schemas/attio/attio-object-view/)
+- [object-view-with-definition](https://apis.io/schemas/attio/attio-object-view-with-definition/)
+- [select-option](https://apis.io/schemas/attio/attio-select-option/)
+- [status](https://apis.io/schemas/attio/attio-status/)
+- [task](https://apis.io/schemas/attio/attio-task/)
+- [thread](https://apis.io/schemas/attio/attio-thread/)
+- [view-attribute](https://apis.io/schemas/attio/attio-view-attribute/)
+- [view-filter](https://apis.io/schemas/attio/attio-view-filter/)
+- [view-sort](https://apis.io/schemas/attio/attio-view-sort/)
+- [workspace-member](https://apis.io/schemas/attio/attio-workspace-member/)
+
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
@@ -225,18 +253,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 20.3** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 20.0** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 1.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 1.1 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 31.6 |
+| Access clarity | 25.5 |
 
-**Agent readiness 45.3** — agent-ready (gated down from agent-native)
+**Agent readiness 44.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -261,8 +289,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/attio/](https://apis.io/providers/attio/).
 
